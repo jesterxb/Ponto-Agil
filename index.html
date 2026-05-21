@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E.E Silva Jardim - Painel de Frequência</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-area">
+            <div class="logo-text">
+                <span class="brand-top">E.E</span>
+                <span class="brand-bottom">SILVA JARDIM</span>
+            </div>
+        </div>
+        
+        <div class="search-bar">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="Busca...">
+        </div>
+
+        <div class="user-area">
+            <div class="notifications-wrapper">
+                <button class="nav-btn" id="notiBtn" title="Notificações">
+                    🔔<span class="badge" id="notiBadge">3</span>
+                </button>
+                
+                <div class="notifications-dropdown" id="notificationsMenu">
+                    <div class="noti-header">
+                        <h4>Notificações Escolares</h4>
+                        <button id="clearAllNoti">Limpar todas</button>
+                    </div>
+                    <div class="noti-list">
+                        <div class="noti-item unread" data-id="noti-1">
+                            <span class="noti-icon">⚠️</span>
+                            <div class="noti-content">
+                                <p><strong>Alerta de Frequência:</strong> Verifique suas ausências em Front-End.</p>
+                                <small>Há 10 minutos</small>
+                            </div>
+                        </div>
+                        <div class="noti-item unread" data-id="noti-2">
+                            <span class="noti-icon">📅</span>
+                            <div class="noti-content">
+                                <p><strong>Calendário:</strong> Cronograma de Banco de Dados disponível.</p>
+                                <small>Há 2 horas</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="settings-wrapper">
+                <button class="nav-btn" id="gearBtn" title="Configurações">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+                <div class="settings-dropdown" id="settingsMenu">
+                    <h4>Configurações</h4>
+                    
+                    <div class="menu-item">
+                        <span><i class="fa-solid fa-moon"></i> Modo Escuro</span>
+                        <label class="switch">
+                            <input type="checkbox" id="darkModeToggle">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="menu-item">
+                        <span><i class="fa-solid fa-bolt"></i> Tirar Animações</span>
+                        <label class="switch">
+                            <input type="checkbox" id="animToggle">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="user-profile">
+                <img src="https://i.pravatar.cc/150?img=12" alt="Foto do Aluno" class="avatar">
+                <span class="user-name">Gabriel Santos</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <h1 class="welcome-title slide-in">Olá, Gabriel! <span class="subtitle">Sua Presença Escolar</span></h1>
+
+        <div class="dashboard-grid">
+            
+            <section class="card card-history fade-in">
+                <h2>HISTÓRICO RECENTE DE AULAS</h2>
+                <div class="timeline">
+                    <div class="timeline-item status-present">
+                        <div class="item-icon">💻</div>
+                        <div class="item-info">
+                            <p class="status-label">✅ PRESENTE | <span class="date">Hoje</span></p>
+                            <p class="time-subject">FRONT-END | Profa. Juliana</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item status-present">
+                        <div class="item-icon">🤖</div>
+                        <div class="item-info">
+                            <p class="status-label">✅ PRESENTE | <span class="date">Ontem</span></p>
+                            <p class="time-subject">I.A (Inteligência Artificial) | Profa. Juliana</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item status-absent">
+                        <div class="item-icon">⚙️</div>
+                        <div class="item-info">
+                            <p class="status-label">❌ FALTA</p>
+                            <p class="time-subject">BACK-END | Profa. Kelly</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item status-present">
+                        <div class="item-icon">🗄️</div>
+                        <div class="item-info">
+                            <p class="status-label">✅ PRESENTE</p>
+                            <p class="time-subject">BANCO DE DADOS | Profa. Kelly</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item status-present">
+                        <div class="item-icon">🌿</div>
+                        <div class="item-info">
+                            <p class="status-label">✅ PRESENTE</p>
+                            <p class="time-subject">VERSIONAMENTO DE CÓDIGO | Profa. Kelly</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item status-present">
+                        <div class="item-icon">📚</div>
+                        <div class="item-info">
+                            <p class="status-label">✅ PRESENTE</p>
+                            <p class="time-subject">PORTUGUÊS | Profa. Luciana</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card card-coordinator fade-in delay-1">
+                <h2>COORDENAÇÃO E MATÉRIA</h2>
+                
+                <div class="coordinator-box">
+                    <div class="coord-header">
+                        <span class="coord-badge">Professor Coordenador</span>
+                        <h3>Prof. Daniel</h3>
+                    </div>
+                    <p class="coord-subject"><strong>Matéria:</strong> Matemática</p>
+                    
+                    <div class="classes-count-box">
+                        <span class="count-number">3</span>
+                        <span class="count-label">Aulas na<br>Semana</span>
+                    </div>
+                </div>
+
+                <div class="chart-wrapper-inside">
+                    <h3 class="mini-title">FREQUÊNCIA GERAL: 92%</h3>
+                    <div class="donut-chart">
+                        <div class="chart-center">
+                            <span class="chart-percentage">92%</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="column-actions fade-in delay-2">
+                <section class="card card-alert">
+                    <h2>ALERTAS DA COORDENAÇÃO</h2>
+                    <div class="alert-box">
+                        <p>⚠️ <strong>Fique atento:</strong> Fale com o coordenador <strong>Daniel</strong> caso precise justificar as ausências da semana.</p>
+                    </div>
+                </section>
+
+                <section class="card card-quick-actions">
+                    <h2>AÇÕES RÁPIDAS</h2>
+                    <button class="btn btn-medical" id="openModalBtn">📄 ENVIAR JUSTIFICATIVA MÉDICA</button>
+                    <button class="btn btn-calendar">📅 VER CALENDÁRIO COMPLETO</button>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="medicalModal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3>Enviar Justificativa Médica</h3>
+                <button class="close-modal-btn" id="closeModalBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Anexe o documento da falta para a secretaria escolar e coordenação do Prof. Daniel.</p>
+                <div class="form-group">
+                    <label>Data da Falta:</label>
+                    <input type="date" id="modalDate">
+                </div>
+                <div class="form-group">
+                    <label>Atestado (PDF ou Imagem):</label>
+                    <input type="file" id="modalFile" accept="image/*,application/pdf">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="cancelModalBtn">Cancelar</button>
+                <button class="btn-primary" id="submitModalBtn">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
